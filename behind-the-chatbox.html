@@ -253,6 +253,15 @@
           padding-top: 50px;
         }
       }
+
+      /* Human intelligence comparison */
+      .hi-card { text-align: center; margin: 0; }
+      .hi-card svg { width: 150px; max-width: 100%; height: 110px; }
+      .hi-human { background: var(--soft); }
+      .hi-ai { background: #eee4d6; }
+      .hi-table { overflow-x: auto; }
+      #hi-reflection button { text-align: left; width: 100%; margin: 5px 0; }
+      #hi-reflection button[aria-pressed="true"] { background: #4b3434; }
     </style>
   </head>
   <body>
@@ -414,9 +423,88 @@
           <p>These are nested categories. APIs sit alongside them as a way for software to communicate.</p>
         </div>
       </section>
-      <!-- 08 / Your turn -->
+      <!-- 08 / Human intelligence vs. artificial intelligence -->
+      <section id="human-intelligence">
+        <div class="eyebrow">08 / Human intelligence vs. artificial intelligence</div>
+        <h2>We both learn, but do we learn in the same way?</h2>
+        <p>Humans and AI systems can solve problems, recognize patterns and generate ideas. But similar results do not necessarily mean similar processes.</p>
+        <div class="grid">
+          <article class="panel hi-card hi-human">
+            <svg viewBox="0 0 160 110" role="img" aria-label="Illustration of a human brain">
+              <g fill="#edbdcd" stroke="#a05e77" stroke-width="2.5" stroke-linecap="round">
+                <path d="M80 25 C65 9 43 17 39 30 C19 29 15 51 25 61 C13 79 33 95 48 89 C56 105 80 98 80 83Z"/>
+                <path d="M80 25 C95 9 117 17 121 30 C141 29 145 51 135 61 C147 79 127 95 112 89 C104 105 80 98 80 83Z"/>
+                <path fill="none" d="M39 30 Q58 29 58 45 M25 61 Q45 49 52 67 M48 89 Q44 74 63 76 M80 51 Q63 48 66 62 M121 30 Q102 29 102 45 M135 61 Q115 49 108 67 M112 89 Q116 74 97 76 M80 51 Q97 48 94 62"/>
+              </g>
+            </svg>
+            <h3>Human Intelligence</h3>
+            <p>Shaped by experience, biology, curiosity, emotions and social interaction.</p>
+          </article>
+          <article class="panel hi-card hi-ai">
+            <svg viewBox="0 0 160 110" role="img" aria-label="Illustration of an artificial neural network">
+              <g stroke="#b5a08a" stroke-width="1.2">
+                <path d="M25 25 L80 18 L135 25" fill="none"/>
+                <path d="M25 25 L80 43 L135 25" fill="none"/>
+                <path d="M25 25 L80 68 L135 25" fill="none"/>
+                <path d="M25 25 L80 93 L135 25" fill="none"/>
+                <path d="M25 55 L80 18 L135 55" fill="none"/>
+                <path d="M25 55 L80 43 L135 55" fill="none"/>
+                <path d="M25 55 L80 68 L135 55" fill="none"/>
+                <path d="M25 55 L80 93 L135 55" fill="none"/>
+                <path d="M25 85 L80 18 L135 85" fill="none"/>
+                <path d="M25 85 L80 43 L135 85" fill="none"/>
+                <path d="M25 85 L80 68 L135 85" fill="none"/>
+                <path d="M25 85 L80 93 L135 85" fill="none"/>
+              </g>
+              <g fill="#d8bda5" stroke="#94775d">
+                <circle cx="25" cy="25" r="7"/>
+                <circle cx="25" cy="55" r="7"/>
+                <circle cx="25" cy="85" r="7"/>
+                <circle cx="80" cy="18" r="7"/>
+                <circle cx="80" cy="43" r="7"/>
+                <circle cx="80" cy="68" r="7"/>
+                <circle cx="80" cy="93" r="7"/>
+                <circle cx="135" cy="25" r="7"/>
+                <circle cx="135" cy="55" r="7"/>
+                <circle cx="135" cy="85" r="7"/>
+              </g>
+            </svg>
+            <h3>Artificial Intelligence</h3>
+            <p>Modern machine learning systems acquire computational patterns through data, training and optimization.</p>
+          </article>
+        </div>
+        <div class="panel hi-table">
+          <table>
+            <thead>
+              <tr><th scope="col">Aspect</th><th scope="col">Human</th><th scope="col">Modern AI models</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Learning</th><td>Experience and interaction</td><td>Data and training</td></tr>
+              <tr><th scope="row">Memory</th><td>Biological, personal and associative</td><td>Learned parameters, input context and sometimes external storage</td></tr>
+              <tr><th scope="row">Emotions</th><td>Experienced and felt</td><td>Can generate emotional language; subjective experience is not established</td></tr>
+              <tr><th scope="row">Decisions</th><td>Reasoning, values and intuition</td><td>Learned patterns and specified objectives</td></tr>
+              <tr><th scope="row">Creativity</th><td>Imagination and lived experience</td><td>Novel outputs generated from learned patterns</td></tr>
+            </tbody>
+          </table>
+          <p class="muted">A simplified comparison, not a complete account of human cognition or every kind of AI.</p>
+        </div>
+        <div class="panel soft" id="hi-reflection">
+          <h3>Let's think about it!</h3>
+          <p>Imagine a friend tells you they are having a difficult day. Both a human and an AI assistant respond with comforting words. What can we conclude from those words alone?</p>
+          <button type="button" data-choice="0" aria-pressed="false">Both must experience empathy in the same way.</button>
+          <button type="button" data-choice="1" aria-pressed="false">An AI can produce empathetic language without that proving it feels empathy.</button>
+          <button type="button" data-choice="2" aria-pressed="false">We cannot determine subjective experience from the response alone.</button>
+          <div class="result" id="hi-feedback" aria-live="polite"></div>
+        </div>
+        <div class="panel soft">
+          <h3>Sapere Aude — Dare to know</h3>
+          <p>Kant's invitation to think for ourselves remains relevant today. AI can help us learn and reason, but we still have a responsibility to question its outputs and decide how to use them.</p>
+          <p><em>Being intelligent and being human are not necessarily the same thing.</em></p>
+        </div>
+      </section>
+      <!-- 09 / Your turn -->
       <section id="quiz">
-        <div class="eyebrow">08 / Your turn</div>
+        <div class="eyebrow">09 / Your turn</div>
         <h2>What did you discover?</h2>
         <div class="panel">
           <form id="quizForm">
@@ -426,9 +514,9 @@
           <div aria-live="polite" class="result" id="score"></div>
         </div>
       </section>
-      <!-- 09 / A human question -->
+      <!-- 10 / A human question -->
       <section>
-        <div class="eyebrow">09 / A human question</div>
+        <div class="eyebrow">10 / A human question</div>
         <h2>Using AI is not the same as understanding it.</h2>
         <p>Throughout our course, we explored how technologies spread and how their creators can lose control over their uses. Mustafa Suleyman calls attention to this containment problem. As AI becomes part of education, work and everyday decisions, understanding its foundations may help us ask better questions about accuracy, privacy, dependence and responsibility. But literacy alone cannot solve every problem: institutions and developers also have responsibilities.</p>
         <p>My hope is that this experience makes AI feel less mysterious without making it seem less powerful. We do not all need to become AI engineers, but we should be able to question the tools we rely on.</p>
@@ -436,9 +524,9 @@
           <h3>If AI becomes part of almost everything we do, should understanding it become part of everyone's education?</h3>
         </div>
       </section>
-      <!-- 10 / Sources & credits -->
+      <!-- 11 / Sources & credits -->
       <section>
-        <div class="eyebrow">10 / Sources &amp; credits</div>
+        <div class="eyebrow">11 / Sources &amp; credits</div>
         <h2>Keep exploring</h2>
         <p>Suggested background reading:</p>
         <ul>
@@ -446,9 +534,10 @@
           <li><a href="https://doi.org/10.1038/nature14539">LeCun, Bengio and Hinton, Deep Learning (2015)</a></li>
           <li><a href="https://arxiv.org/abs/1706.03762">Vaswani et al., Attention Is All You Need (2017)</a></li>
           <li><a href="https://developer.mozilla.org/en-US/docs/Glossary/API">MDN: API glossary</a></li>
+          <li>Immanuel Kant, An Answer to the Question: What Is Enlightenment? (1784, course reading).</li>
           <li>Mustafa Suleyman, The Coming Wave — The Containment Problem (course reading).</li>
         </ul>
-        <p>Personal inspiration: This project was inspired by a conversation with my dad, who helped me understand complex technological concepts through everyday examples. My goal is to recreate that learning experience for others. AI assisted with the explanations, design,and educational simulations. All simulations use fictional or illustrative data.</p>
+        <p>Personal inspiration: This project was inspired by a conversation with my dad, who helped me understand complex technological concepts through everyday examples. My goal is to recreate that learning experience for others. AI-assisted development was used to bring this concept to life, including explanations, design, coding and educational simulations. All interactive simulations use illustrative data for educational purposes.</p>
       </section>
     </main>
     <footer>Behind the Chatbox ♡ · Human Artifact · Laura Guevara</footer>
@@ -475,7 +564,20 @@
       function tokenDemo() { let [s, choices] = examples[+$('context').value]; $('sentence').textContent = s + ' ___'; $('tokens').replaceChildren(); $('tokenResult').textContent = ''; choices.forEach(([word, p]) => { let b = document.createElement('button'); b.textContent = word + ' · ' + p + '%'; b.onclick = () => { $('sentence').textContent = s + ' ' + word; $('tokenResult').textContent = 'Selected token: ' + word + '. A real model would then predict another token based on the updated context.'; }; $('tokens').append(b); }); }
       $('context').onchange = tokenDemo;
       tokenDemo();
-      // 08 — Knowledge quiz
+      // 08 — Human intelligence reflection
+      const hiButtons = document.querySelectorAll('#hi-reflection button[data-choice]');
+      const hiMessages = [
+        'Not necessarily. Similar words do not establish similar inner experiences.',
+        'Exactly. Producing empathetic language is not evidence by itself of felt empathy.',
+        'Exactly. A response alone cannot establish subjective experience.'
+      ];
+      hiButtons.forEach(button => {
+        button.addEventListener('click', () => {
+          hiButtons.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+          $('hi-feedback').textContent = hiMessages[Number(button.dataset.choice)];
+        });
+      });
+      // 09 — Knowledge quiz
       const qs = [['What does an API do?', ['Lets software communicate', 'Trains every AI model', 'Stores all internet data'], 0, 'An API defines how software communicates.'], ['Deep learning is…', ['Unrelated to machine learning', 'A type of machine learning', 'A delivery API'], 1, 'Deep learning uses multilayer neural networks.'], ['Many LLMs generate text by…', ['Checking every fact in a database', 'Reading human thoughts', 'Predicting successive tokens'], 2, 'Token prediction can produce plausible but incorrect text.'], ['Does fluent AI output guarantee accuracy?', ['Yes', 'No'], 1, 'Fluency is not a guarantee of truth.']];
       qs.forEach(([q, opts], i) => { let f = document.createElement('fieldset'), l = document.createElement('legend'); l.textContent = q; f.append(l); opts.forEach((o, j) => { let label = document.createElement('label'), r = document.createElement('input'); r.type = 'radio'; r.name = 'q' + i; r.value = j; r.required = true; label.append(r, ' ' + o); f.append(label); }); $('questions').append(f); });
       $('quizForm').onsubmit = e => { e.preventDefault(); let fd = new FormData(e.target), n = 0; $('score').replaceChildren(); qs.forEach((q, i) => { let ok = +fd.get('q' + i) === q[2]; n += ok; let p = document.createElement('p'); p.textContent = (ok ? '✓ ' : 'Review: ') + q[3]; $('score').append(p); }); let h = document.createElement('h3'); h.textContent = n + ' / ' + qs.length + ' correct'; $('score').prepend(h); };
